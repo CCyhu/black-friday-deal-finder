@@ -2,7 +2,8 @@
 // price in US dollars, a link to the product at the store, when the price was checked (UTC) and where it was read.
 // Every deal below was read from the named source on 2026-11-28. verdict is our signal on whether it is really a
 // deal: "New low" (a source calls it an all-time low), "Strong price" (40% or more off), "Good price" (25-39% off),
-// "Routine sale" (under 25% off).
+// "Routine sale" (under 25% off). The list is sorted by the site, biggest discount first, unless the shopper picks
+// another sort; nothing here is a placeholder, and no price was guessed.
 
 export const deals = [
   // Tech
