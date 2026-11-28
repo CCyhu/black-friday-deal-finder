@@ -4,6 +4,7 @@
 // it is really a deal. This program copies app/ and screenshots/ to /output and
 // writes /output/dossier.json with the vendored make.fun library. The library
 // file vendor/makefun-frontend.ts is the kit's copy, left exactly as handed out.
+// The board covers Tech, Home & Kitchen, Toys & Games and Fashion & Beauty.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';

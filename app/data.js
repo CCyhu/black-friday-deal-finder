@@ -27,7 +27,7 @@ export const deals = [
     category: "Tech",
     price: 149,
     was: 249,
-    url: "https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG/?tag=httpwwwtechsp-20",
+    url: "https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG/",
     checked: "2026-11-28T05:47:00Z",
     source: "TechSpot Black Friday roundup; 9to5Mac; Target lists $149.99",
     verdict: "New low",
