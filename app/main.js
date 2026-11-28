@@ -35,7 +35,7 @@ function render() {
   if (match) {
     const found = deals.find((d) => d.id === decodeURIComponent(match[1]));
     document.title = `${found ? found.title : 'Not found'} | Friday Finds`;
-    app.innerHTML = found ? deal(found) : missing();
+    app.innerHTML = found ? deal(found, deals) : missing();
   } else {
     document.title = 'Friday Finds — Black Friday deals, checked';
     app.innerHTML = list(deals, filters);
@@ -48,6 +48,14 @@ function render() {
       countEl.textContent = `Showing ${items.length} of ${deals.length} deals`;
     };
     paint();
+    app.querySelectorAll('.store-summary a[data-store]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        filters.store = a.dataset.store;
+        render();
+        app.querySelector('.filters').scrollIntoView();
+      });
+    });
     app.querySelector('#q').addEventListener('input', (e) => {
       filters.q = e.target.value;
       paint();
